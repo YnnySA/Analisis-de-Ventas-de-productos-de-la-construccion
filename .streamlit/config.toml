@@ -1,0 +1,12 @@
+[theme]
+# El color de fondo principal de la aplicación (el gris claro que te gustó)
+backgroundColor = "#F0F2F6"
+
+# El color de fondo secundario (para la barra lateral, widgets, etc.)
+secondaryBackgroundColor = "#FFFFFF"
+
+# El color principal para texto, encabezados y elementos interactivos
+textColor = "#262730"
+
+# El color para elementos interactivos como botones, sliders, etc.
+primaryColor = "#FF6B6B"
